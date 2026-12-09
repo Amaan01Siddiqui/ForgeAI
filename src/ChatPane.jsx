@@ -91,7 +91,7 @@ export default function ChatPane() {
               payload: { name: 'startConversation', type: 'event', value: { text: 'hello' } },
             })
           }
-          if (action.type === 'WEB_CHAT/SEND_MESSAGE' || action.type === 'DIRECT_LINE/POST_ACTIVITY') {
+          if (action.type === 'WEB_CHAT/SEND_MESSAGE') {
             setStarted(true)
           }
           return next(action)
