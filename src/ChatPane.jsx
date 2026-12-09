@@ -124,7 +124,6 @@ export default function ChatPane() {
       {status === 'error' && (
         <div className="chat-status">Couldn't connect to ForgeAI. Please refresh and try again.</div>
       )}
-      <div className="webchat-host" ref={hostRef} />
       {status === 'ready' && !started && (
         <div className="starters">
           {STARTERS.map((s) => (
@@ -132,6 +131,7 @@ export default function ChatPane() {
           ))}
         </div>
       )}
+      <div className="webchat-host" ref={hostRef} />
     </div>
   )
 }
