@@ -19,6 +19,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+h1, h2, .brand, .step-number {
   font-family: 'Bebas Neue', Impact, sans-serif;
   font-weight: 400;
 }
