@@ -2,13 +2,13 @@ import { useState } from 'react'
 import ChatPane from './ChatPane.jsx'
 
 const features = [
-  { icon: '🎯', title: 'Personalized', text: 'Built around your goals, your equipment and your body.' },
-  { icon: '💬', title: 'Conversational', text: 'Just chat. No long forms, no spreadsheets to fill out.' },
-  { icon: '📚', title: 'Grounded', text: 'Backed by CDC and ACSM physical activity guidelines.' },
+  { icon: '🎯', title: 'Personalized', text: 'Built around your goals, equipment and body.' },
+  { icon: '💬', title: 'Conversational', text: 'Describe your goal in your own words in a chat.' },
+  { icon: '📚', title: 'Grounded', text: 'Answers follow CDC and ACSM physical activity guidelines.' },
 ]
 
 const steps = [
-  { n: '01', title: 'Tell it your story', text: 'Share your goal, equipment and experience level.' },
+  { n: '01', title: 'Share your details', text: 'Share your goal, equipment and experience level.' },
   { n: '02', title: 'Get your plan', text: 'A weekly plan built specifically around you.' },
   { n: '03', title: 'Stay on track', text: 'Check in anytime for motivation, swaps or adjustments.' },
 ]
@@ -48,7 +48,7 @@ function App() {
         <h1>
           FORGE YOUR <em>DISCIPLINE.</em>
         </h1>
-        <p className="tagline">Your personalized workout plan, built to push you. Powered by AI, grounded in real exercise science.</p>
+        <p className="tagline">Your personalized workout plan, built to push you, with answers based on CDC and ACSM exercise guidelines.</p>
         <div className="hero-actions">
           <button className="cta" onClick={() => setShowChat(true)}>Start your plan →</button>
         </div>
@@ -62,14 +62,9 @@ function App() {
         </div>
       </section>
 
-      <section className="stats">
-        <div><strong>CDC</strong><span>guideline-based</span></div>
-        <div><strong>ACSM</strong><span>evidence-backed</span></div>
-        <div><strong>24/7</strong><span>always available</span></div>
-      </section>
 
       <section className="features">
-        <p className="section-label">Built different</p>
+        <p className="section-label">Features</p>
         <div className="feature-grid">
           {features.map((f) => (
             <div className="feature" key={f.title}>
@@ -97,7 +92,7 @@ function App() {
       </section>
 
       <section className="final-cta">
-        <h2>READY TO GET STARTED?</h2>
+        <h2>BUILD YOUR FIRST PLAN</h2>
         <button className="cta" onClick={() => setShowChat(true)}>Start your plan →</button>
       </section>
 

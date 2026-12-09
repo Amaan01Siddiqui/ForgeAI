@@ -19,7 +19,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, .brand, .step-number, .stats strong {
   font-family: 'Bebas Neue', Impact, sans-serif;
   font-weight: 400;
 }
@@ -190,20 +189,6 @@ h1, h2, .brand, .step-number, .stats strong {
   margin-bottom: 4px;
 }
 
-/* stats */
-.stats {
-  display: flex;
-  justify-content: center;
-  gap: clamp(1.5rem, 6vw, 4.5rem);
-  padding: 2rem 1.5rem;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  background: var(--bg2);
-}
-.stats div { text-align: center; }
-.stats strong { display: block; font-size: 38px; color: var(--ember); letter-spacing: 0.04em; }
-.stats span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
-
 /* sections */
 .section-label {
   text-align: center;
@@ -371,5 +356,4 @@ footer p { font-size: 12px; color: #6b685f; margin: 0; }
 @media (max-width: 720px) {
   .feature-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 3rem; }
-  .stats strong { font-size: 30px; }
 }
