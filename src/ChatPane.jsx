@@ -17,7 +17,7 @@ const styleOptions = {
   primaryFont: "Inter, system-ui, sans-serif",
   fontSizeSmall: '85%',
   hideUploadButton: true,
-  botAvatarInitials: 'F',
+  botAvatarImage: '/logo.svg',
   userAvatarInitials: 'ME',
   avatarBorderRadius: '50%',
   avatarSize: 36,

@@ -42,7 +42,8 @@ h1, h2, .brand, .step-number, .stats strong {
   justify-content: space-between;
   align-items: center;
 }
-.brand { font-size: 26px; letter-spacing: 0.06em; }
+.brand { font-size: 26px; letter-spacing: 0.06em; display: inline-flex; align-items: center; gap: 10px; }
+.brand-logo { width: 38px; height: 38px; }
 .brand span { color: var(--ember); }
 .nav-cta {
   background: transparent;

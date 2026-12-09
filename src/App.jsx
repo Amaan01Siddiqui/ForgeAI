@@ -23,7 +23,7 @@ function App() {
           <button className="back-button" onClick={() => setShowChat(false)}>
             ← Back
           </button>
-          <span className="brand">FORGE<span>AI</span></span>
+          <span className="brand"><img src="/logo.svg" alt="" className="brand-logo" />FORGE<span>AI</span></span>
           <span className="chat-spacer" />
         </div>
         <h2>Let's build your plan</h2>
@@ -38,7 +38,7 @@ function App() {
   return (
     <div className="app">
       <nav className="nav">
-        <span className="brand">FORGE<span>AI</span></span>
+        <span className="brand"><img src="/logo.svg" alt="" className="brand-logo" />FORGE<span>AI</span></span>
         <button className="nav-cta" onClick={() => setShowChat(true)}>Start</button>
       </nav>
 
