@@ -8,6 +8,8 @@
 ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+**[🔗 Live Demo](https://forge-ai-ten-rho.vercel.app/)**
+
 </div>
 
 ---
