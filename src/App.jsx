@@ -1,7 +1,5 @@
 import { useState } from 'react'
-
-const CHAT_URL =
-  'https://copilotstudio.microsoft.com/environments/Default-7cf48d45-3ddb-4389-a9c1-c115526eb52e/bots/cre46_ForgeAI/webchat?__version__=2'
+import ChatPane from './ChatPane.jsx'
 
 const features = [
   { icon: '🎯', title: 'Personalized', text: 'Built around your goals, your equipment and your body.' },
@@ -31,7 +29,7 @@ function App() {
         <h2>Let's build your plan</h2>
         <p className="chat-intro">Tell ForgeAI your goal, equipment, and experience level to get started.</p>
         <div className="chatbot-container">
-          <iframe src={CHAT_URL} title="ForgeAI Chatbot"></iframe>
+          <ChatPane />
         </div>
       </div>
     )
