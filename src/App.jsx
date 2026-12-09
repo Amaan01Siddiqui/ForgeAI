@@ -8,7 +8,7 @@ const features = [
 ]
 
 const steps = [
-  { n: '01', title: 'Share your details', text: 'Share your goal, equipment and experience level.' },
+  { n: '01', title: 'Share your details', text: 'Tell ForgeAI your goal, equipment and experience level.' },
   { n: '02', title: 'Get your plan', text: 'A weekly plan built specifically around you.' },
   { n: '03', title: 'Stay on track', text: 'Check in anytime for motivation, swaps or adjustments.' },
 ]
