@@ -14,7 +14,7 @@
 
 ## 📖 Overview
 
-ForgeAI is a chat-based fitness coach. Users ask questions about workouts, training and healthy habits, and the coach answers in plain language. The agent is built in Microsoft Copilot Studio and grounded in guidelines from the **American College of Sports Medicine (ACSM)** and the **Centers for Disease Control and Prevention (CDC)**, so its advice comes from trusted sources rather than guesswork. A React front end provides the chat interface.
+ForgeAI is a chat-based fitness coach. Users ask questions about workouts, training and healthy habits, and the coach answers in plain language. The agent is built in Microsoft Copilot Studio and grounded in guidelines from the **American College of Sports Medicine (ACSM)** and the **Centers for Disease Control and Prevention (CDC)**, so its advice comes from trusted sources rather than guesswork. A React + Vite website hosts the agent's chat.
 
 ---
 
@@ -24,8 +24,8 @@ ForgeAI is a chat-based fitness coach. Users ask questions about workouts, train
 |---|---|---|
 | 💬 | **Conversational Coaching** | Ask fitness questions in natural language and get clear answers |
 | 📚 | **Evidence-Based Answers** | Responses grounded in ACSM and CDC physical activity guidelines |
-| 🏋️ | **Workout Guidance** | Help with exercise selection, training plans and progression |
-| ⚛️ | **React Interface** | Clean, responsive chat UI built in React |
+| 🏋️ | **Personalized Plans** | Tell it your goal, equipment and experience level to get a weekly plan |
+| ⚛️ | **React + Vite Site** | Landing page with the Copilot Studio chat embedded in the app |
 
 ---
 
@@ -33,7 +33,7 @@ ForgeAI is a chat-based fitness coach. Users ask questions about workouts, train
 
 ```mermaid
 flowchart LR
-    U[User] --> R[React Chat UI]
+    U[User] --> R[React + Vite Site]
     R --> C[Copilot Studio Agent]
     C --> K[(ACSM & CDC Guidelines)]
     C --> R
@@ -49,7 +49,7 @@ flowchart LR
 git clone https://github.com/Amaan01Siddiqui/ForgeAI.git
 cd ForgeAI
 npm install
-npm start
+npm run dev
 ```
 
 > ⚠️ ForgeAI gives general fitness information, not medical advice. Check with a healthcare professional before starting a new exercise program.
@@ -58,6 +58,5 @@ npm start
 
 ## 🗺️ Roadmap
 
-- [ ] Personalized plans based on user goals and experience level
 - [ ] Progress tracking
 - [ ] Nutrition guidance
